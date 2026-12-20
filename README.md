@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey there, I'm SharpPhantom13 🎲
 
-<!--
-**SharpPhantom13/SharpPhantom13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer who loves drones
 
-Here are some ideas to get you started:
+**Which languages do you speak?**
+Native Bulgarian, learning Korean.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning Rust and Bash; Exploring Python; Building a local-first app.
+
+**What do you work with?**
+Swift, SQL & PostgreSQL, TypeScript, Python & FastAPI, Python & pandas, R, Dart.
+
+**What do you do outside of code?**
+Into baking and bouldering. Weekends are for side projects and long walks.
+
+_Thanks for reading — feel free to look around._
